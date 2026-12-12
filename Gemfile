@@ -23,6 +23,6 @@ gem 'rubocop-rake', '~> 0.7'
 gem 'rubocop-rspec', '~> 3'
 gem 'simplecov', '~> 0.22'
 gem 'timecop', '~> 0.9'
-gem 'yard', '~> 0.9', '>= 0.9.35'
+gem 'yard', '~> 0.9', '>= 0.9.44'
 
 gem 'opensearch-ruby', '~> 4.0.0.pre.beta.3'
